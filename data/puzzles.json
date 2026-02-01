@@ -1,0 +1,78 @@
+{
+  "total_puzzles": 30,
+  "worlds": [
+    {
+      "id": 1,
+      "name": "The Inbox",
+      "description": "Where all messages begin their journey",
+      "levels": [
+        {
+          "id": "world1_level1",
+          "type": "word_correction",
+          "corrupted": "Wellcome too teh Wurld of Blurbs",
+          "correct": "Welcome to the World of Blurbs",
+          "hint": "The greeting seems jumbled...",
+          "story_reward": "intro_1"
+        },
+        {
+          "id": "world1_level2",
+          "type": "word_correction",
+          "corrupted": "Oralando iz a tyop",
+          "correct": "Orlando is a typo",
+          "hint": "Who is our hero?",
+          "story_reward": "intro_2"
+        },
+        {
+          "id": "world1_level3",
+          "type": "word_correction",
+          "corrupted": "Evry misteak has meening",
+          "correct": "Every mistake has meaning",
+          "hint": "A philosophical truth...",
+          "story_reward": null
+        },
+        {
+          "id": "world1_level4",
+          "type": "missing_letter",
+          "corrupted": "The _uick brown f_x jumps",
+          "correct": "The quick brown fox jumps",
+          "hint": "Fill in the blanks",
+          "story_reward": null
+        },
+        {
+          "id": "world1_level5",
+          "type": "word_correction",
+          "corrupted": "Langauge is teh hart of communikation",
+          "correct": "Language is the heart of communication",
+          "hint": "How we connect...",
+          "story_reward": "intro_3"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "The Archive",
+      "description": "Ancient texts corrupted by time",
+      "levels": []
+    },
+    {
+      "id": 3,
+      "name": "The Void",
+      "description": "Where meaning goes to die... or be reborn",
+      "levels": []
+    }
+  ],
+  "stories": {
+    "intro_1": {
+      "title": "The Awakening",
+      "text": "Orlando blinked into existence between the letters 'r' and 'l'. He wasn't supposed to be here—a typo in a world of perfect text. But here he was, and something was very wrong with the words around him."
+    },
+    "intro_2": {
+      "title": "Self Discovery",
+      "text": "\"I am... a mistake?\" Orlando pondered. But as he looked around at the corrupted blurbs, he realized that perhaps mistakes weren't meant to be erased. Perhaps they were meant to be understood."
+    },
+    "intro_3": {
+      "title": "The Mission",
+      "text": "The Blurbs whispered to Orlando. They were fragments of meaning, lost and confused. Someone had to help them find their way back to clarity. And who better than a typo who understood what it meant to be out of place?"
+    }
+  }
+}
